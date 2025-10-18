@@ -1,0 +1,49 @@
+{
+  "name": "ap2-protocol-interactive",
+  "version": "1.0.0",
+  "description": "Interactive visualization of the Agent Payments Protocol (AP2) - demonstrating secure AI-driven commerce with human oversight",
+  "type": "module",
+  "author": "AP2 Protocol Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/ap2-trusted-graph.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/ap2-trusted-graph/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/ap2-trusted-graph#readme",
+  "keywords": [
+    "ap2",
+    "agent-payments",
+    "ai-commerce",
+    "payment-protocol",
+    "verifiable-credentials",
+    "react",
+    "vite",
+    "visualization"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,jsx,json,md}\""
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.462.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^6.0.1",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0"
+  }
+}
